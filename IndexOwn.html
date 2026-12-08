@@ -1,0 +1,208 @@
+git clone<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Personal Portfolio</title>
+	<link rel="stylesheet" href="StyleOwn.css">
+    
+    <script src="https://kit.fontawesome.com/7be4013806.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@7.12.15/dist/sweetalert2.all.min.js"></script>
+    
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="imag/logo.png" class="logo">
+                    <ul id="sidemenu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <i class="fa-solid fa-xmark" id="phone" onclick="closemenu()"></i>
+                    </ul>
+                    <i class="fa-solid fa-bars" id="phone" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Student</p>
+                <h1>Hi, I'm <span>Kaaviya</span> from India</h1>
+            </div>
+        </div>
+    </div>
+            <!------------------about section-------------------------->
+            <div id="about">
+                <div class="container">
+                    <div class="row">
+                        <div class="about-col-1">
+                            <img src="imag/about1.png">
+                    </div>
+                        <div class="about-col-2">
+                            <h1 class="sub-title">About Me</h1>
+                            <p>I'm a passionate and aspiring developer who enjoys creating modern, responsive, and user-friendly websites. I love exploring new technologies, solving problems, and turning creative ideas into meaningful digital experiences.</p>
+                             <div class="tab-titles">
+                                <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+                                <p class="tab-links" onclick="openTab('experience')">Experience</p>
+                                <p class="tab-links" onclick="openTab('education')">Education</p>
+                            </div>
+                            <div class="tab-contents active-tab" id="skills">
+                                <ul>
+                                    <li> <span>Frontend Development</span> <br>Developing user interfaces with HTML, CSS, and JavaScript</li>
+                                    <li> <span>Backend Development</span> <br>Building server-side applications with Python and Node.js</li>
+                                    <li> <span>Database Management</span> <br>Designing and maintaining databases with SQL and NoSQL technologies</li>
+                                </ul>
+                            </div>
+                            <div class="tab-contents" id="experience">
+                                <ul>
+                                    <li> <span>2025</span> <br>virtual internship in Web Development </li>
+                                    <li> <span>2026-Current</span> <br>virtual internship in Fullstack Development </li>
+                            </div>
+                            <div class="tab-contents" id="education">
+                                <ul>
+                                    <li> <span>2024</span> <br> Completed the school</li>
+                                    <li> <span>2024-2028 Pursuing</span> <br>Bachelor of Engineering</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-------services section------->
+            <div id="services">
+                <div class="container">
+                 <h1 class="sub-title">My Services</h1>
+                 <div class="services-list">
+                    <div>
+                        <i class="fas fa-code" id="icon"></i>
+                        <h2>Web Development</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fas fa-crop-simple" id="icon"></i>
+                        <h2>App Development</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                    <div>
+                        <i class="fa-brands fa-app-store" id="icon"></i>
+                        <h2>Web Design</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                </div>
+                </div> 
+            </div>
+            <!-------portfolio section------->
+            <div id="portfolio">
+                <div class="container">
+                    <h1 class="sub-title">My Work</h1>
+                    <div class="work-list">
+                        <div class="work">
+                            <img src="imag/work-1.png">
+                            <div class="layer">
+                                <h3>Project Title 1</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                    </div>
+                    <div class="work">
+                            <img src="imag/work-2.png">
+                            <div class="layer">
+                                <h3>Project Title 2</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                        </div>
+                        <div class="work">
+                            <img src="imag/work-3.png">
+                            <div class="layer">
+                                <h3>Project Title 3</h3>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn">See more</a>
+                </div>
+
+            </div>
+        </div>
+        <!------contact us------->
+        <div id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-left">
+                        <h1 class="sub-title">Contact Me</h1>
+                        <p><i class="fa-regular fa-paper-plane" id="iconc"></i> contact@example.com</p>
+                        <p><i class="fa-solid fa-circle-user" id="iconc"></i> 0123456789</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                        <a href="imag/cv.pdf" download class="btn btn2">Download CV</a>
+                    </div>
+                    <div class="contact-right">
+                        <form name="submit-to-google-sheet">
+                            <input type="text" name="Name" placeholder="Your name" required>
+                            <input type="email" name="Email" placeholder="Your email" required>
+                            <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                            <button type="submit" class="btn btn2">Submit</button> 
+                             <span id="msg"></span>
+                        </form>
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>
+                    Copyright © kaaviya.<i class="fa-solid fa-heart"></i> Made with complete knowledge
+                </p>
+            </div>
+        </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function openTab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        } 
+    </script>
+    <script>
+        var sidemeu=document.getElementById("sidemenu");
+        function openmenu(){
+            sidemeu.style.right="0";
+        }
+        function closemenu(){
+            sidemeu.style.right="-200px";
+        }
+    </script>
+    <script>
+      const scriptURL = "https://script.google.com/macros/s/AKfycbw0nE_3tknkgbV-RzgDrGkk4BOzZ56TXDUpzfVpkFfuvcL20B6rFy9PIyio9G8HgmHQaw/exec"
+      const form = document.forms["submit-to-google-sheet"];
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        var formData = new FormData(form);
+
+        fetch(scriptURL, { method: "POST", body: formData })
+          .then((response) => {
+            swal("Done", "Submitted Successfully.", "success");
+            form.reset();
+          },500)
+          .catch((error) => {
+            swal("Error", "Something went wrong. please try again!", "error");
+          });
+      });
+    </script>
+</body>
+</html>
